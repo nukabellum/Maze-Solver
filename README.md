@@ -1,5 +1,5 @@
 # Maze-Solver
-A program for solving text-based mazes as a Project for FHV
+A program for solving text-based mazes as a Project for the FHV
 
 # Dokumentation:
 ## 26.11.2026:
