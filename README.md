@@ -1,7 +1,7 @@
 # Maze-Solver
 A program for solving text-based mazes as a Project for FHV
 
-# Dokumentation Maze-Solver:
+# Dokumentation:
 ## 26.11.2026:
 Besprechung von Projektideen
 
